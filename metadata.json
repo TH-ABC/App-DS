@@ -1,0 +1,5 @@
+{
+  "name": "ProductScope AI",
+  "description": "An automated product photography tool that removes backgrounds, cleans up artifacts (like strings), analyzes design, and generates new creative prompts for redesigns.",
+  "requestFramePermissions": []
+}
